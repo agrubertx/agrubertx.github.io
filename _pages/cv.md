@@ -6,7 +6,7 @@ author_profile: true
 redirect_from:
   - /resume
 ---
-Full CV in PDF version [available here](../files/Gruber_CV.pdf), current through 8/2026. 
+Full CV in PDF version [available here](../files/Gruber_CV.pdf), current through 12/2026. 
 
 {% include base_path %}
 
@@ -44,7 +44,7 @@ Full CV in PDF version [available here](../files/Gruber_CV.pdf), current through
 ## Selected Publications
 ---
 ### Journal Articles
-1. <ins>Anthony Gruber</ins>, Irina Tezaur.  *Variationally Consistent Hamiltonian Model Reduction.*  **SIAM J. Appl. Dyn. Sys.** (2024)
+1. <ins>Anthony Gruber</ins>, Irina Tezaur.  *Variationally Consistent Hamiltonian Model Reduction.*  **SIAM J. Appl. Dyn. Sys.** (2025)
 1. <ins>Anthony Gruber</ins>, Max Gunzburger, Lili Ju, Zhu Wang.  *Energetically Consistent Model Reduction for Metriplectic Systems.*  **Comput. Methods Appl. Mech. Eng.** (2022)
 <!-- 1. <ins>Anthony Gruber</ins>, Max Gunzburger, Lili Ju, Zhu Wang. *A Multifidelity Monte Carlo Method for Realistic Computational Budgets.*  **J. Sci. Comput.** (2022) -->
 1. <ins>Anthony Gruber</ins>, Eugenio Aulisa.  *Computational p-Willmore Flow with Conformal Penalty.*  **ACM Trans. Graph.** (2020)

@@ -23,7 +23,7 @@ FR. *Property-preserving model reduction for conservative and dissipative system
 - **Anthony Gruber**, ICLR 2025 poster advertisement, Singapore. *Efficiently Parameterized Neural Metriplectic Systems*, (5 min; Apr. 7, 2025).
 
 [Video](https://slideslive.com/39009240/rversible-and-irreversible-bracketbased-dynamics-for-deep-graph-neural-networks?ref=speaker-18597){: .btn .btn--info .btn--small}{: .align-right}
-- **Anthony Gruber**, NeurIPS 2023 poster advertisement, New Orleans, LA. *Hamiltonian and metriplectic model reduction*, (5 min; Dec. 10, 2023).
+- **Anthony Gruber**, NeurIPS 2023 poster advertisement, New Orleans, LA. *Reversible and irreversible bracket-based dynamics for deep graph neural networks*, (5 min; Dec. 10, 2023).
 
 <!-- 
 ## Invited Presentations  

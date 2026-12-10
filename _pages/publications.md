@@ -5,13 +5,28 @@ author_profile: true
 excerpt: "Publications"
 ---
 
-Recorded here is a list of publications, current through 8/2026.
+Recorded here is a list of publications, current through 12/2026.
 
 ## Journal Articles
+1. [Preprint](https://arxiv.org/abs/2603.08488#){: .btn .btn--info .btn--small}{: .align-right}
+<sub> Eric Parish, <ins>Anthony Gruber</ins>, Patrick Blonigan, Irina Tezaur.  
+[NN-OpInf: An operator inference approach using structure-preserving composable neural networks.](https://doi.org/10.1016/j.jcp.2026.115505)  
+**J. Comput. Phys.** (2027). </sub>
+
+1. [Preprint](https://arxiv.org/abs/2609.14812#){: .btn .btn--info .btn--small}{: .align-right}
+<sub> Ian Moore, Ping-Hsuan Tsai, <ins>Anthony Gruber</ins>, Ionuț Farcaș, Christopher Wentland, Irina Tezaur, Traian Iliescu.  
+[Learning Long-Term Stable Operator Inference Reduced-Order Models of Fluid Flows through Online Spatial Filtering.](https://www.sciencedirect.com/science/article/pii/S0045782526009060)  
+**Comput. Methods Appl. Mech. Eng.** (2027). </sub>
+
+1. [Preprint](https://arxiv.org/abs/2604.26280#){: .btn .btn--info .btn--small}{: .align-right}
+<sub> Arjun Vijaywargiya, Eric C. Cyr, <ins>Anthony Gruber</ins>.  
+[Structure-Aware Tensorial Model Reduction.](https://doi.org/10.1016/j.cma.2026.119508)  
+**Comput. Methods Appl. Mech. Eng.** (2027). </sub>
+
 1. [Preprint](https://arxiv.org/abs/2502.10888#){: .btn .btn--info .btn--small}{: .align-right}
-<sub> Arjun Vijaywargia, Shane A. McQuarrie, <ins>Anthony Gruber</ins>.  
-*Tensor Parametric Hamiltonian Operator Inference.*  
-**SIAM J. Appl. Dyn. Sys.**  (to appear). </sub>
+<sub> Arjun Vijaywargiya, Shane A. McQuarrie, <ins>Anthony Gruber</ins>.  
+[Tensor Parametric Hamiltonian Operator Inference.](https://doi.org/10.1137/25M1756491)  
+**SIAM J. Appl. Dyn. Sys.** (2026). </sub>
 
 1. [Preprint](https://arxiv.org/abs/2511.20687#){: .btn .btn--info .btn--small}{: .align-right}
 <sub> Irina Tezaur, Eric Parish, <ins>Anthony Gruber</ins>, Ian Moore, Christopher Wentland, Alejandro Mota.  
@@ -103,7 +118,12 @@ Recorded here is a list of publications, current through 8/2026.
 [On the variation of curvature functionals in a space form with application to a generalized Willmore energy.](https://doi.org/10.1007/s10455-019-09661-0)  
 **Ann. Glob. Anal. Geom.** (2019) </sub>
 
-## Articles in Refereed Conference Proceedings
+## Refereed Conference Papers (Full-Paper Review)
+1. [Preprint](https://openreview.net/pdf?id=z7ilspv4uH){: .btn .btn--info .btn--small}{: .align-right}
+<sub> Jaehyeon Park, Mingu Kang, Dongseok Lee, Woojin Cho, Kookjin Lee, <ins>Anthony Gruber</ins>, Youngjoon Hong, Noseong Park.  
+*PDE-PFN: Prior-Data Fitted Neural PDE Solver.*  
+**40th NeurIPS Proceedings** (2026). </sub>
+
 1. [Preprint](https://arxiv.org/abs/2508.11205#){: .btn .btn--info .btn--small}{: .align-right}
 <sub> Cheng Jing, Uvini Balasuriya Mudiyanselage, Woojin Cho, Minju Jo, <ins>Anthony Gruber</ins>, Kookjin Lee.  
 [Meta-Learning Structure-Preserving Dynamics](https://openreview.net/forum?id=k66TZFhUSQ)  
@@ -115,20 +135,25 @@ Recorded here is a list of publications, current through 8/2026.
 **13th ICLR Proceedings** (2025). </sub>
 
 1. [Preprint](https://arxiv.org/abs/2305.15616#){: .btn .btn--info .btn--small}{: .align-right}
+<sub> <ins>Anthony Gruber</ins>, Kookjin Lee, Nathaniel Trask.  
+[Reversible and Irreversible Bracket-Based Dynamics for Deep Graph Neural Networks.](https://openreview.net/forum?id=4SoTUaTK8N)  
+**37th NeurIPS Proceedings** (2023). </sub>
+
+1. [Here](http://proceedings.mlr.press/v97/bridges19a/bridges19a.pdf){: .btn .btn--info .btn--small}{: .align-right}
+<sub> Robert A. Bridges, <ins>Anthony D. Gruber</ins>, Christopher Felder, Miki Verma, Chelsey Hoff.  
+[Active Manifolds: A non-linear analogue to Active Subspaces.](http://proceedings.mlr.press/v97/bridges19a.html)  
+**36th ICML Proceedings**, PMLR 97:764-772 (2019). </sub>
+
+## Papers in Conference Proceedings
+1. [Here](https://arc.aiaa.org/doi/10.2514/6.2026-1614){: .btn .btn--info .btn--small}{: .align-right}
+<sub> <ins>Anthony Gruber</ins>, Gianluca Geraci, Patrick J. Blonigan, Eric Parish, Michael Eldred.  
+[Advancements in Reduced Order Model-Based Multifidelity Uncertainty Quantification for High-Speed Flows.](https://arc.aiaa.org/doi/10.2514/6.2026-1614)  
+**AIAA SciTech 2026 Forum** (2026). </sub>
+
+1. [Here](https://doi.org/10.7546/giq-29-2024-1-10){: .btn .btn--info .btn--small}{: .align-right}
 <sub> Eugenio Aulisa, <ins>Anthony Gruber</ins>, Magdalena Toda.  
 [Generalized Willmore Energies and Applications.](https://doi.org/10.7546/giq-29-2024-1-10)  
 **Geom. Integr. Quantization**, vol. 29 (2024). </sub>
-
-1. [Preprint](https://arxiv.org/abs/2305.15616#){: .btn .btn--info .btn--small}{: .align-right}
-<sub> Mingu Kang, Dongseok Lee, Woojin Cho, Jaehyeon Park, Kookjin Lee, <ins>Anthony Gruber</ins>, Youngjoon Hong, Noseong Park.  
-[Can we pre-train ICL-based SFMs for the zero-shot inference of the 1D CDR problem with noisy
-data?](https://openreview.net/pdf/6e57f7c19bea601f663acfc7206f2d654e6e5a01.pdf)  
-**NeurIPS FM4Science Workshop** (2024). </sub>
-
-1. [Preprint](https://arxiv.org/abs/2305.15616#){: .btn .btn--info .btn--small}{: .align-right}
-<sub> <ins>Anthony Gruber</ins>, Kookjin Lee, Nathaniel Trask.  
-[Reversible and Irreversible Bracket-Based Dynamics for Deep Graph Neural Networks.](https://openreview.net/forum?id=4SoTUaTK8N)  
-**17th NeurIPS Proceedings** (2023). </sub>
 
 1. [Preprint](/files/preprints/QRDSE.pdf){: .btn .btn--info .btn--small}{: .align-right}
 <sub> <ins>Anthony Gruber</ins>, Eugenio Aulisa.  
@@ -143,19 +168,15 @@ data?](https://openreview.net/pdf/6e57f7c19bea601f663acfc7206f2d654e6e5a01.pdf)
 1. [Preprint](/files/preprints/PWillmoreGIQ.pdf){: .btn .btn--info .btn--small}{: .align-right}
 <sub> Eugenio Aulisa, <ins>Anthony Gruber</ins>, Magdalena Toda, Hung Tran.  
 [New Developments on the p-Willmore Energy of Surfaces.](https://doi.org/10.7546/giq-21-2020-57-65)  
-**Geom. Integr. Quantization**, vol. 21 (2019). </sub>
+**Geom. Integr. Quantization**, vol. 21 (2020). </sub>
 
-1. [Here](http://proceedings.mlr.press/v97/bridges19a/bridges19a.pdf){: .btn .btn--info .btn--small}{: .align-right}
-<sub> Robert A. Bridges, <ins>Anthony D. Gruber</ins>, Christopher Felder, Miki Verma, Chelsey Hoff.  
-[Active Manifolds: A non-linear analogue to Active Subspaces.](http://proceedings.mlr.press/v97/bridges19a.html)  
-**36th ICML Proceedings**, PMLR 97:764-772 (2019). </sub>
+## Workshop Papers (Non-Archival)
+1. [Here](https://openreview.net/pdf/6e57f7c19bea601f663acfc7206f2d654e6e5a01.pdf){: .btn .btn--info .btn--small}{: .align-right}
+<sub> Mingu Kang, Dongseok Lee, Woojin Cho, Kookjin Lee, <ins>Anthony Gruber</ins>, Nathaniel Trask, Youngjoon Hong, Noseong Park.  
+[Can we pre-train ICL-based SFMs for the zero-shot inference of the 1D CDR problem with noisy data?](https://openreview.net/forum?id=RQkG40b1Tw)  
+**NeurIPS Workshop on Foundation Models for Science** (2024). </sub>
 
 ## Others
-1. [Here](/files/preprints/Gruber_AIAA_2026.pdf){: .btn .btn--info .btn--small}{: .align-right}
-<sub> <ins>Anthony Gruber</ins>, Gianluca Geraci, Patrick J. Blonigan, Eric Parish, Michael Eldred.  
-[Advancements in Reduced Order Model-Based Multifidelity Uncertainty Quantification for High-Speed Flows.](https://arc.aiaa.org/doi/10.2514/6.2026-1614)  
-**AIAA Proceedings** (2026). </sub>
-
 1. [Here](https://www.sandia.gov/app/uploads/sites/210/2025/12/CSRI-2025-proceedings_FINALDec1.pdf#page=260){: .btn .btn--info .btn--small}{: .align-right}
 <sub> Ritoban Roy-Chowdhury, Irina Tezaur, Nathan M. Urban, <ins>Anthony Gruber.</ins>  
 [Onsager’s variational principle for solving inverse problems.](https://www.sandia.gov/ccr/csri-summer-programs/computer-science-research-institute-summer-proceedings-2025/)  
@@ -174,7 +195,7 @@ inspired graph neural networks.](https://www.sandia.gov/ccr/csri-summer-programs
 
 1. [Here](https://arxiv.org/abs/2509.12228#){: .btn .btn--info .btn--small}{: .align-right}
 <sub> Cameron Rodriguez, Irina Tezaur, Alejandro Mota, <ins>Anthony Gruber</ins>, Eric Parish, Christopher Wentland.  
-[Transmission Conditions for the Non-Overlapping Schwarz Coupling of Full Order and Operator Inference Models.](https://www.sandia.gov/ccr/csri-summer-programs/computer-science-research-institute-summer-proceedings-2024/)  
+[Transmission Conditions for the Non-Overlapping Schwarz Coupling of Full Order and Operator Inference Models.](https://www.sandia.gov/ccr/csri-summer-programs/computer-science-research-institute-summer-proceedings-2025/)  
 **CSRI Summer Proceedings** (2025). </sub>
 
 1. [Here](https://www.osti.gov/servlets/purl/2462988){: .btn .btn--info .btn--small}{: .align-right}
@@ -183,8 +204,8 @@ inspired graph neural networks.](https://www.sandia.gov/ccr/csri-summer-programs
 **tech. rep., Sandia National Lab. (SNL-NM), Albuquerque, NM (United States)** (2024). </sub>
 
 1. [Here](https://www.sandia.gov/app/uploads/sites/210/2024/12/CSRI-2024-proceedings_Final.pdf#page=180){: .btn .btn--info .btn--small}{: .align-right}
-<sub> Arjun Vijaywargia, Shane A. McQuarrie, <ins>Anthony Gruber</ins>.  
-[Tensor Parametric Operator Inference with Hamiltonian Structure.](https://www.sandia.gov/ccr/csri-summer-programs/computer-science-research-institute-summer-proceedings-2024/)  
+<sub> Arjun Vijaywargiya, Shane A. McQuarrie, <ins>Anthony Gruber</ins>.  
+[Tensor Parametric Operator Inference with Structure Information.](https://www.sandia.gov/ccr/csri-summer-programs/computer-science-research-institute-summer-proceedings-2024/)  
 **CSRI Summer Proceedings** (2024). </sub>
 
 1. [Here](https://arxiv.org/abs/2409.01433#){: .btn .btn--info .btn--small}{: .align-right}
@@ -198,6 +219,15 @@ inspired graph neural networks.](https://www.sandia.gov/ccr/csri-summer-programs
 **TTU Electronic Thesis and Dissertation Repository** (2019). </sub>
 
 ## Submitted Articles
+1. [Preprint](https://arxiv.org/abs/2609.17837#){: .btn .btn--info .btn--small}{: .align-right}
+<sub> Trishit Mondal, Irina Tezaur, <ins>Anthony Gruber</ins>.  
+*Adaptive Hybrid Coupling with Operator Inference, the Overlapping Schwarz Alternating Method and Reinforcement Learning.*  
+(preprint). </sub>
+
+1. <sub> <ins>Anthony Gruber</ins>, Cheng Jing, Kookjin Lee, Yixuan He.  
+*A Normal Form for Softmax Attention.*  
+(under review). </sub>
+
 1. [Preprint](https://arxiv.org/abs/2607.18312#){: .btn .btn--info .btn--small}{: .align-right}
 <sub> Ritoban Roy-Chowdhury, Mohammad Sina Nabizadeh, Oliver Gross, <ins>Anthony Gruber</ins>, Albert Chern.  
 *Vakonomic Fluids.*  
@@ -208,29 +238,24 @@ inspired graph neural networks.](https://www.sandia.gov/ccr/csri-summer-programs
 *Flexible and Stable Dynamics Discovery with Onsager's Variational Principle.*  
 (under review). </sub>
 
-1. [Preprint](https://arxiv.org/abs/2604.26280#){: .btn .btn--info .btn--small}{: .align-right}
-<sub> Arjun Vijaywargiya, Eric C. Cyr, <ins>Anthony Gruber.</ins>  
-*Structure-Aware Tensorial Model Reduction.*  
-(under review). </sub>
-
-1. [Preprint](https://arxiv.org/abs/2603.08488#){: .btn .btn--info .btn--small}{: .align-right}
-<sub> Eric Parish, <ins>Anthony Gruber</ins>, Patrick Blonigan, Irina Tezaur.  
-*NN-OpInf: an operator inference approach using structure-preserving composable neural networks.*  
-(under review). </sub>
-
 1. [Preprint](https://arxiv.org/abs/2512.01888#){: .btn .btn--info .btn--small}{: .align-right}
 <sub> Adrienne M. Propp, Mauro Perego, Eric C. Cyr, <ins>Anthony Gruber</ins>, Amanda A. Howard, Alexander Heinlein, Panos Stinis, Daniel M. Tartakovsky.  
 *Domain-Decomposed Graph Neural Network Surrogate Modeling for Ice Sheets.*  
 (under review). </sub>
 
-1. [Preprint](https://arxiv.org/abs/2501.06686#){: .btn .btn--info .btn--small}{: .align-right}
-<sub> Sanghyun Hong, Fan Wu, <ins>Anthony Gruber</ins>, Kookjin Lee.  
-*Rethinking privacy in neural networks through continuous-time dynamics.*  
+1. [Preprint](https://arxiv.org/abs/2510.05350#){: .btn .btn--info .btn--small}{: .align-right}
+<sub> Ian Moore, <ins>Anthony Gruber</ins>, Christopher Wentland, Irina Tezaur.  
+*Domain Decomposition-Based Coupling of High-Fidelity Finite Element and Reduced Order Operator Inference Models Using the Schwarz Alternating Method.*  
+(preprint). </sub>
+
+1. [Preprint](https://arxiv.org/abs/2509.04653#){: .btn .btn--info .btn--small}{: .align-right}
+<sub> Jonas A. Actor, <ins>Anthony Gruber</ins>, Eric C. Cyr.  
+*Deriving Transformer Architectures from Implicit Multinomial Regression.*  
 (under review). </sub>
 
-1. [Preprint](https://openreview.net/pdf?id=z7ilspv4uH){: .btn .btn--info .btn--small}{: .align-right}
-<sub> Jaehyeon Park, Mingu Kang, Dongseok Lee, Woojin Cho, Kookjin Lee, <ins>Anthony Gruber</ins>, Youngjoon Hong, Noseong Park.  
-*PDE-PFN: Prior-Data Fitted Neural PDE Solver.*  
+1. [Preprint](https://arxiv.org/abs/2501.06686#){: .btn .btn--info .btn--small}{: .align-right}
+<sub> Sanghyun Hong, Fan Wu, Jayoung Kim, <ins>Anthony Gruber</ins>, Noseong Park, Kookjin Lee.  
+*Rethinking privacy in neural networks through continuous-time dynamics.*  
 (under review). </sub>
 
 1. [Preprint](https://arxiv.org/abs/2410.06219#){: .btn .btn--info .btn--small}{: .align-right}
