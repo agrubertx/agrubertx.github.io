@@ -47,7 +47,7 @@ Broad research keywords which tend to interest me include: geometric mechanics, 
 
 Structure-Preserving Model Reduction
 -----
-<img src="/images/sec_bracket_rom.png" style="max-height: 275px; max-width: 325px; margin-right: 16px" align=left>  Due to their high computational cost, scientific studies based on large-scale simulation frequently operate at a data deficit which creates problems inverse to the issues with "big data".  Particularly, there is a need for efficient model reduction strategies which can serve as cheap and reliable surrogates for the high-fidelity models used in practical applications.  These projects develop reduced-order models which retain the mathematical structure of the full-order model, such as a Hamiltonian or metriplectic form, so that properties like energy conservation and stability hold for the surrogate as well.  Both intrusive (Galerkin) and nonintrusive (Operator Inference) approaches are considered.
+<img src="/images/sec_bracket_rom.png" style="max-height: 220px; max-width: 100%; margin-bottom: 10px">
 
 <details markdown="1"><summary><b>Projects</b></summary>
 {: .notice}
@@ -105,7 +105,7 @@ Structure-Preserving Model Reduction
 
 Structure-Preserving Machine Learning for Dynamical Systems
 -----
-<img src="/images/sec_ohta_kawasaki.png" style="max-height: 275px; max-width: 325px; margin-right: 16px" align=left>  Machine learning models of physical dynamics are usually trained only to fit data, and nothing prevents a learned model from violating conservation laws or the laws of thermodynamics.  These projects build such principles into the model itself, using Hamiltonian, metriplectic, and Onsager variational formulations.  The resulting models conserve energy, produce entropy, or remain stable over long rollouts by construction.
+<img src="/images/sec_ohta_kawasaki.png" style="max-height: 220px; max-width: 100%; margin-bottom: 10px">
 
 <details markdown="1"><summary><b>Projects</b></summary>
 {: .notice}
@@ -145,10 +145,9 @@ Structure-Preserving Machine Learning for Dynamical Systems
 
 Differential Geometry and Geometric Mechanics
 -----
-<img src="/images/Willmore-Hopf-5-1.jpeg" style="max-height: 225px; max-width: 325px; margin-right: 16px" align=left>  My doctoral training was in differential geometry, and these projects reflect that background.  They concern rigidity and uniqueness results for immersed submanifolds, quaternionic methods for surface meshing, curvature functionals and their critical points, and variational principles in fluid mechanics.
+<img src="/images/Willmore-Hopf-5-1.jpeg" style="max-height: 220px; max-width: 100%; margin-bottom: 10px">
 <br>
 (Hopf torus courtesy of [Álvaro Pámpano](https://www.math.ttu.edu/~apampano/index.html).)
-<br clear="left">
 
 <details markdown="1"><summary><b>Rigidity Results for Immersed Submanifolds</b></summary>
 {: .notice}
@@ -242,9 +241,6 @@ a stability result involving round spheres. Further study is done on a generaliz
 <details markdown="1"><summary><b>Geometric Mechanics</b></summary>
 {: .notice}
 
-Many equations of fluid mechanics can be derived from variational principles.  These projects study such principles, including vakonomic formulations in which constraints are imposed directly on the action.
-<br clear="left"><br>
-
 ### Vakonomic Fluids  [Preprint](https://arxiv.org/abs/2607.18312#){: .btn .btn--info .btn--small}{: .align-right}
 <img src="/images/vakonomic_variations.png" style="max-height: 300px; max-width: 300px; margin-right: 16px; margin-bottom: 10px" align=left>  **Abstract:** We introduce a novel discretization of the incompressible Euler equations based on their interpretation as geodesic equations on the Lie group of volume-preserving diffeomorphisms. It is well known that encoding diffeomorphisms and their infinitesimal generators through a discretized Koopman representation places a nonholonomic constraint on discrete velocities, for which there is no consensus on a variational treatment. We show that taking the vakonomic perspective, as opposed to the usual perspective of Lagrange--d'Alembert, yields discrete fluid trajectories that remain geodesics on a (sub-)Riemannian manifold. In particular, the resulting vakonomic dynamics are Lie--Poisson and their solutions admit a discrete relabeling symmetry, leading to machine-precision satisfaction of Casimir invariants along with a discrete analogue of Kelvin's Circulation Theorem. Using an efficient momentum map representation based on low-rank Clebsch variables, we show that these vakonomic fluids behave stably and consistently even at low grid resolutions, leading to increased robustness and physical realism in the long term.
 <br><br>
@@ -256,7 +252,7 @@ Many equations of fluid mechanics can be derived from variational principles.  T
 
 Nonlinear Dimension Reduction and Function Approximation
 -----
-<img src="/images/sec_prnn_levelsets.png" style="max-height: 275px; max-width: 325px; margin-right: 16px" align=left>  Parameter studies built on expensive simulations must often approximate a function of many inputs from relatively few samples.  Many such functions vary strongly along only a few directions or level-set structures in their domain.  These projects identify this structure with nonlinear methods which extend the active subspace method of Constantine et al., so that regression can be performed in a space of much lower dimension.
+<img src="/images/sec_prnn_levelsets.png" style="max-height: 220px; max-width: 100%; margin-bottom: 10px">
 
 <details markdown="1"><summary><b>Projects</b></summary>
 {: .notice}
@@ -285,10 +281,16 @@ Using accessible, low-dimensional functions as initial examples, we show AM redu
 
 Mathematical Foundations of Deep Learning
 -----
-<img src="/images/sec_attention.png" style="max-height: 275px; max-width: 325px; margin-right: 16px" align=left>  Modern neural network architectures are largely designed by empirical trial, and the reasons for their success are often unclear.  These projects study architectures such as transformers and continuous-time networks as mathematical objects, using tools from optimization, dynamical systems, and stochastic analysis.
+<img src="/images/sec_attention.png" style="max-height: 220px; max-width: 100%; margin-bottom: 10px">
 
 <details markdown="1"><summary><b>Projects</b></summary>
 {: .notice}
+
+### A Normal Form for Softmax Attention
+<img src="/images/normal_form_coords.png" style="max-height: 300px; max-width: 300px; margin-right: 16px; margin-bottom: 10px" align=left>  **Abstract:** We show that every softmax attention head admits a unique three-term normal form with interpretable components. An inspired choice of gauge in the score function clearly separates geometric and topological contributions, including a metric term which is the complement of a Laplacian in a head-induced geometry, a 1-cochain whose circulation encodes the area of token triangles, and a rank-one offset that biases the keys independently of the queries. This enables a precise characterization of when softmax attention is purely diffusive and when differently represented discrete Laplacian operators are the same. Applying the proposed normal form shows that softmax attention generically implements a quasilinear advection-diffusion equation satisfying a discrete maximum principle, guaranteeing stable information propagation regardless of its weights. Additional analysis shows that the metric and circulation terms in the normal form determine a guaranteed rate at which a softmax head mixes tokens, while the remaining offset term bounds the amount of attention that each key can receive. Ultimately, this leads to a reinterpretation of observed phenomena related to attention sinks and oversmoothing that may be useful for understanding deep attention networks.
+<br><br>
+(Joint with Cheng Jing, [Kookjin Lee](https://scai.engineering.asu.edu/faculty/kookjin-lee/), and Yixuan He.)
+{: .notice--info}
 
 ### Deriving Transformer Architectures from Implicit Multinomial Regression  [Preprint](https://arxiv.org/abs/2509.04653#){: .btn .btn--info .btn--small}{: .align-right}
 <img src="/images/transformer_evolution.png" style="max-height: 300px; max-width: 300px; margin-right: 16px; margin-bottom: 10px" align=left>  **Abstract:** While attention has been empirically shown to improve model performance, it lacks a rigorous mathematical justification. This short paper establishes a novel connection between attention mechanisms and multinomial regression. Specifically, we show that in a fixed multinomial regression setting, optimizing over latent features yields solutions that align with the dynamics induced on features by attention blocks. In other words, the evolution of representations through a transformer can be interpreted as a trajectory that recovers the optimal features for classification.
@@ -307,7 +309,7 @@ Mathematical Foundations of Deep Learning
 
 Domain Decomposition and Hybrid FOM–ROM Coupling
 -----
-<img src="/images/sec_humboldt_inputs.png" style="max-height: 275px; max-width: 325px; margin-right: 16px" align=left>  Reduced-order models are inexpensive but can lose accuracy in regions with complex or localized behavior, while full-order models are accurate but expensive everywhere.  Domain decomposition allows the two to be combined, with each subdomain assigned the model best suited to it.  These projects use the Schwarz alternating method to couple full-order finite element models with Operator Inference reduced-order models, and they use domain decomposition to train graph neural network surrogates on large meshes.
+<img src="/images/sec_humboldt_inputs.png" style="max-height: 220px; max-width: 100%; margin-bottom: 10px">
 
 <details markdown="1"><summary><b>Projects</b></summary>
 {: .notice}
@@ -341,10 +343,16 @@ Domain Decomposition and Hybrid FOM–ROM Coupling
 
 Multifidelity Uncertainty Quantification
 -----
-<img src="/images/sec_mpas_gyre.png" style="max-height: 275px; max-width: 325px; margin-right: 16px" align=left>  Uncertainty quantification requires many evaluations of a model, which is prohibitive when each high-fidelity simulation is expensive.  Multifidelity Monte Carlo methods combine a small number of high-fidelity samples with many samples from cheaper surrogate models, producing unbiased estimators with lower variance at a fixed computational cost.  These projects develop such estimators for realistic computational budgets and apply them to climate and high-speed flow models.
+<img src="/images/sec_mpas_gyre.png" style="max-height: 220px; max-width: 100%; margin-bottom: 10px">
 
 <details markdown="1"><summary><b>Projects</b></summary>
 {: .notice}
+
+### Advancements in Reduced Order Model-Based Multifidelity Uncertainty Quantification for High-Speed Flows  [Here](https://arc.aiaa.org/doi/10.2514/6.2026-1614){: .btn .btn--info .btn--small}{: .align-right}
+<img src="/images/hifire_momentum.png" style="max-height: 300px; max-width: 300px; margin-right: 16px; margin-bottom: 10px" align=left>  **Abstract:** This work investigates the efficiency and utility of the reduced-basis method for creating lower-fidelity approximations, such as projection-based reduced-order models (ROMs), within a multifidelity (MF) uncertainty propagation framework. Building on previous work, we present an offline workflow, where the ROMs in the MF ensemble are pre-trained, and an online/hybrid workflow, where the ROMs are trained as part of the MF resource allocation problem. For this latter case, we propose a novel algorithm that uses data-driven surrogates to aid in solving a resource optimization combining training and sampling costs. Related to online ROM training, we also consider the general model tuning problem, involving the determination of optimal ROM hyper-parameters within a bi-level tuning workflow, enhancing the performance of a combined ROM and full-order model (FOM) ensemble in minimizing MF estimator variance. Finally, we also provide results for surrogate-based MF approaches based on polynomial chaos, which can provide additional statistical quantities like densities and Sobol’ indices. While the approaches presented in this work are general in nature, demonstrations focus on high-speed flows; in particular, on a forward propagation problem for the HIFiRE-1 test vehicle, in which the turbulence coefficients of the Reynolds-averaged Navier Stokes (RANS) model are assumed to be uncertain.
+<br><br>
+(Joint with Gianluca Geraci, [Patrick J. Blonigan](https://www.sandia.gov/-pblonig/), [Eric Parish](https://ericparish.netlify.app), and Michael Eldred.)
+{: .notice--info}
 
 ### Multifidelity Monte Carlo Estimation for Efficient Uncertainty Quantification in Climate-Related Modeling  [Preprint](https://egusphere.copernicus.org/preprints/2022/egusphere-2022-797/){: .btn .btn--info .btn--small}{: .align-right}
 <img src="/images/ice_mfmc.png" style="max-height: 250px; max-width: 250px; margin-right: 16px; margin-bottom: 10px" align=left>  **Abstract:** Uncertainties in an output of interest that depends on the solution of a complex system (e.g., of partial differential equations with random inputs) are often, if not nearly ubiquitously, determined in practice using Monte Carlo (MC) estimation.  While simple to implement, MC estimation fails to provide reliable information about statistical quantities (such as the expected value of the output of interest) in application settings such as climate modeling for which obtaining a single realization of the output of interest is a costly endeavor.  Specifically, the dilemma encountered is that many samples of the output of interest have to be collected in order to obtain an MC estimator having sufficient accuracy; so many, in fact, that the available computational budget is not large enough to effect the number of samples needed. To circumvent this dilemma, we consider using multifidelity Monte Carlo (MFMC) estimation which leverages the use of less costly and less accurate surrogate models (such as coarser grids, reduced-order models, simplified physics, interpolants, etc.) to achieve, for the same computational budget, higher accuracy compared to that obtained by an MC estimator or, looking at it another way, an MFMC estimator obtains the same accuracy as the MC estimator at lower computational cost.  The key to the efficacy of MFMC estimation is the fact that most of the required computational budget is loaded onto the less costly surrogate models, so that very few samples are taken of the more expensive model of interest.  We first provide a more detailed discussion about the need to consider an alternate to MC estimation for uncertainty quantification.  Subsequently, we present a review, in an abstract setting, of the MFMC approach along with its application to three climate-related benchmark problems as a proof-of-concept exercise.
@@ -363,7 +371,7 @@ Multifidelity Uncertainty Quantification
 
 Neural and Mesh-Free PDE Solvers
 -----
-<img src="/images/sec_pdepfn_swe.png" style="max-height: 275px; max-width: 325px; margin-right: 16px" align=left>  Neural networks provide flexible function classes for approximating the solutions of PDEs, but standard approaches such as physics-informed neural networks can be slow to train and must be retrained for each new problem.  These projects develop alternatives, including in-context learning models which infer solutions to new PDEs without retraining and trainable Gaussian basis methods built on weak formulations.
+<img src="/images/sec_pdepfn_swe.png" style="max-height: 220px; max-width: 100%; margin-bottom: 10px">
 
 <details markdown="1"><summary><b>Projects</b></summary>
 {: .notice}
