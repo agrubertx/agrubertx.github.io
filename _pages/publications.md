@@ -145,7 +145,7 @@ Recorded here is a list of publications, current through 12/2026.
 **36th ICML Proceedings**, PMLR 97:764-772 (2019). </sub>
 
 ## Papers in Conference Proceedings
-1. [Here](https://arc.aiaa.org/doi/10.2514/6.2026-1614){: .btn .btn--info .btn--small}{: .align-right}
+1. [Here](/files/preprints/Gruber_AIAA_2026.pdf){: .btn .btn--info .btn--small}{: .align-right}
 <sub> <ins>Anthony Gruber</ins>, Gianluca Geraci, Patrick J. Blonigan, Eric Parish, Michael Eldred.  
 [Advancements in Reduced Order Model-Based Multifidelity Uncertainty Quantification for High-Speed Flows.](https://arc.aiaa.org/doi/10.2514/6.2026-1614)  
 **AIAA SciTech 2026 Forum** (2026). </sub>
@@ -224,7 +224,7 @@ inspired graph neural networks.](https://www.sandia.gov/ccr/csri-summer-programs
 *Adaptive Hybrid Coupling with Operator Inference, the Overlapping Schwarz Alternating Method and Reinforcement Learning.*  
 (preprint). </sub>
 
-1. <sub> <ins>Anthony Gruber</ins>, Cheng Jing, Kookjin Lee, Yixuan He.  
+1. <sub> <ins>Anthony Gruber</ins>, Cheng Jing, Yixuan He, Kookjin Lee.  
 *A Normal Form for Softmax Attention.*  
 (under review). </sub>
 
