@@ -47,7 +47,7 @@ Broad research keywords which tend to interest me include: geometric mechanics, 
 
 Structure-Preserving Model Reduction
 -----
-<img src="/images/sec_bracket_rom.png" style="max-height: 220px; max-width: 100%; margin-bottom: 10px">
+<img src="/images/GCNN_recon2.png" style="max-height: 220px; max-width: 100%; margin-bottom: 10px">
 
 <details markdown="1"><summary><b>Projects</b></summary>
 {: .notice}
@@ -145,14 +145,17 @@ Structure-Preserving Machine Learning for Dynamical Systems
 
 Differential Geometry and Geometric Mechanics
 -----
-<img src="/images/Willmore-Hopf-5-1.jpeg" style="max-height: 220px; max-width: 100%; margin-bottom: 10px">
-<br>
-(Hopf torus courtesy of [Álvaro Pámpano](https://www.math.ttu.edu/~apampano/index.html).)
+<img src="/images/sec_vakonomic_vortices.png" style="max-height: 220px; max-width: 100%; margin-bottom: 10px">
+
+<details markdown="1"><summary><b>Projects</b></summary>
+{: .notice}
 
 <details markdown="1"><summary><b>Rigidity Results for Immersed Submanifolds</b></summary>
 {: .notice}
 
-Many practical problems involving shape deformation can be understood in the context of "allowable" mappings between Riemannian spaces.  When these mappings are constrained by natural geometric conditions on e.g. curvature, their existence is governed by overdetermined PDEs which are difficult to approach using classical analytic techniques.  These projects establish characterization results in my preferred style for certain classes of mappings which I have encountered in applications.
+<img src="/images/Willmore-Hopf-5-1.jpeg" style="max-height: 225px; max-width: 225px; margin-right: 16px" align=left>  Many practical problems involving shape deformation can be understood in the context of "allowable" mappings between Riemannian spaces.  When these mappings are constrained by natural geometric conditions on e.g. curvature, their existence is governed by overdetermined PDEs which are difficult to approach using classical analytic techniques.  These projects establish characterization results in my preferred style for certain classes of mappings which I have encountered in applications.
+<br>
+(Hopf torus courtesy of [Álvaro Pámpano](https://alvaropampano.github.io/).)
 <br clear="left"><br>
 
 ### Planar Immersions with Prescribed Curl and Jacobian Determinant are Unique  [Preprint](https://arxiv.org/abs/2107.13707#){: .btn .btn--info .btn--small}{: .align-right}
@@ -194,19 +197,19 @@ Many practical problems involving shape deformation can be understood in the con
 ### Instability of Closed $$p$$-Elastic Curves in $$\mathcal{S}^2$$  [Preprint](https://arxiv.org/abs/2209.11597#){: .btn .btn--info .btn--small}{: .align-right}
 <img src="/images/spherical_curve_3-5.png" style="max-height: 180px; max-width: 180px; margin-right: 16px" align=left> **Abstract:** For $$p \in \mathbb{R}$$, we show that non-circular closed p-elastic curves in $$\mathbb{S}^2$$ exist only when $$p=2$$, in which case they are classical elastic curves, or when $$p\in(0,1)$$. In the latter case, we prove that for every pair of relatively prime natural numbers $$n$$ and $$m$$ satisfying $$m<2n<2\sqrt{m}$$, there exists a closed spherical $$p$$-elastic curve with non-constant curvature which winds around a pole $$n$$ times and closes up in m periods of its curvature. Further, we show that all closed spherical $$p$$-elastic curves for $$p\in(0,1)$$ are unstable as critical points of the p-elastic energy.
 <br><br>
-(Joint with [Magdalena Toda](http://www.math.ttu.edu/~mtoda/) and [Álvaro Pámpano](https://www.math.ttu.edu/~apampano/index.html).)
+(Joint with [Magdalena Toda](http://www.math.ttu.edu/~mtoda/) and [Álvaro Pámpano](https://alvaropampano.github.io/).)
 {: .notice--info}
 
 ### On p-Willmore Disks with Boundary Energies  [Preprint](https://arxiv.org/abs/2110.14778#){: .btn .btn--info .btn--small}{: .align-right}
 <img src="/images/bubble.png" style="max-height: 180px; max-width: 180px; margin-right: 16px" align=left> **Abstract:** We consider an energy functional on surface immersions which includes contributions from both boundary and interior. Inspired by physical examples, the boundary is modeled as the center line of a generalized Kirchhoff elastic rod, while the interior term is arbitrarily dependent on the mean curvature and linearly dependent on the Gaussian curvature. We study equilibrium configurations for this energy in general among topological disks, as well as specifically for the class of examples known as p-Willmore energies.
 <br><br>
-(Joint with [Magdalena Toda](http://www.math.ttu.edu/~mtoda/) and [Álvaro Pámpano](https://www.math.ttu.edu/~apampano/index.html).)
+(Joint with [Magdalena Toda](http://www.math.ttu.edu/~mtoda/) and [Álvaro Pámpano](https://alvaropampano.github.io/).)
 {: .notice--info}
 
 ### Regarding the Euler-Plateau Problem with Elastic Modulus  [Preprint](https://arxiv.org/abs/2010.00149#){: .btn .btn--info .btn--small}{: .align-right}
 <img src="/images/elastic_modulus.png" style="max-height: 180px; max-width: 180px; margin-right: 16px; margin-bottom: 10px" align=left>  **Abstract:** We study equilibrium configurations for the Euler-Plateau energy with elastic modulus, which couples an energy functional of Euler-Plateau type with a total curvature term often present in models for the free energy of biomembranes. It is shown that the potential minimizers of this energy are highly dependent on the choice of physical rigidity parameters, and that the area of critical surfaces can be computed entirely from their boundary data. When the elastic modulus does not vanish, it is shown that axially symmetric critical immersions and critical immersions of disk type are necessarily planar domains bounded by area-constrained elasticae. The cases of topological genus zero with multiple boundary components and unrestricted genus with control on the geodesic torsion are also discussed, and sufficient conditions are given which establish the same conclusion in these cases.
 <br><br>
-(Joint with [Magdalena Toda](http://www.math.ttu.edu/~mtoda/) and [Álvaro Pámpano](https://www.math.ttu.edu/~apampano/index.html).)
+(Joint with [Magdalena Toda](http://www.math.ttu.edu/~mtoda/) and [Álvaro Pámpano](https://alvaropampano.github.io/).)
 {: .notice--info}
 
 ### Stationary Surfaces with Boundaries  [Preprint](https://arxiv.org/abs/1912.07103#){: .btn .btn--info .btn--small}{: .align-right}
@@ -246,6 +249,8 @@ a stability result involving round spheres. Further study is done on a generaliz
 <br><br>
 (Joint with [Ritoban Roy-Chowdhury](https://ritobanrc.github.io), [Mohammad Sina Nabizadeh](https://sinabiz.github.io), [Oliver Gross](https://olligross.github.io), and [Albert Chern](https://cseweb.ucsd.edu/~alchern/).)
 {: .notice--info}
+
+</details>
 
 </details>
 
